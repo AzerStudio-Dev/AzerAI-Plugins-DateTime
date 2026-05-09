@@ -12,6 +12,7 @@ async def get_datetime(
     ctx: RunContext,  # type: ignore
 ) -> str:
     """Cari tarix və zamanı al."""
+    
     try:
         now = datetime.now()
         date_time_str = now.strftime("%Y-%m-%d %H:%M:%S")

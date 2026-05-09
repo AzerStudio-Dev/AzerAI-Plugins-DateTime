@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "azerai-plugins-datetime"
-version = "5.0.0"
+version = "5.0.1"
 description = "**AzerAI DateTime Plugin** - Tarix Və Zaman Plugin"
 readme = "README.md"
 license = {text = "MIT"}
