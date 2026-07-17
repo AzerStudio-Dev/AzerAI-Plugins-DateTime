@@ -3,7 +3,7 @@ AzerAI DateTime Plugin - Plugin Haqqında Məlumatlar Və Metadata
 """
 PLUGIN_INFO = {
     "name": "azerai-plugins-datetime",
-    "version": "5.0.1",
+    "version": "5.0.2",
     "author": "AzerStudio Dev",
     "description": "**AzerAI DateTime Plugin** - Tarix Və Zaman Plugin",
     "license": "MIT",
